@@ -1,11 +1,32 @@
+# 🤖 Futuristic Chatbot Interface
 
-  # Futuristic Chatbot Interface Design
+A modern and futuristic **chatbot user interface** built with React, designed to deliver a smooth, clean, and engaging conversational experience.
 
-  This is a code bundle for Futuristic Chatbot Interface Design. The original project is available at https://www.figma.com/design/MDnSdFnSGWVa2kUXkFv7hN/Futuristic-Chatbot-Interface-Design.
+This project focuses on **UI/UX**, performance, and a minimal developer-friendly structure.
 
-  ## Running the code
+---
 
-  Run `npm i` to install the dependencies.
+## ✨ Features
 
-  Run `npm run dev` to start the development server.
-  
+- 🚀 Futuristic & clean chatbot UI  
+- 💬 Smooth conversational layout  
+- ⚡ Fast and responsive design  
+- 🧩 Component-based React architecture  
+- 🎨 Modern styling with scalable structure  
+
+---
+
+## 🛠 Tech Stack
+
+- React  
+- TypeScript / JavaScript  
+- Vite  
+- Modern CSS / Tailwind (if used)
+
+---
+
+## ▶️ Running the Project Locally
+
+### Install dependencies
+```bash
+npm i
